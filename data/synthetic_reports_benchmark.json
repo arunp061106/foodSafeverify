@@ -1,0 +1,1552 @@
+{
+  "accuracy": {
+    "reports_tested": 24,
+    "records_tested": 72,
+    "sample_id_accuracy": 1.0,
+    "food_type_accuracy": 1.0,
+    "parameter_accuracy": 1.0,
+    "value_accuracy": 1.0,
+    "unit_accuracy": 1.0,
+    "limit_accuracy": 1.0,
+    "overall_field_accuracy": 1.0,
+    "note": "Evaluated on 24 synthetic text/PDF-style certificates via strict schema extraction. Vision-API image accuracy depends on external LLM provider when configured."
+  },
+  "reports": [
+    {
+      "report_index": 1,
+      "sample_id": "BENCH-2001",
+      "food_type": "Spices (Chilli/Turmeric)",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2001\nFood Matrix: Spices (Chilli/Turmeric)\nReport Date: 2026-12-01\n----------------------------------------\nTotal Aflatoxins | MISSING ug/kg | Limit: 30.0 ug/kg\nCadmium | 0.0624 mg/kg | Limit: 0.1 mg/kg\nLead | 1.53 mg/kg | Limit: 2.0 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Aflatoxins",
+          "value": null,
+          "unit": "ug/kg",
+          "limit": 30.0
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0624,
+          "unit": "mg/kg",
+          "limit": 0.1
+        },
+        {
+          "parameter": "Lead",
+          "value": 1.53,
+          "unit": "mg/kg",
+          "limit": 2.0
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2001",
+        "food_type": "Spices (Chilli/Turmeric)",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-01",
+        "records": [
+          {
+            "parameter": "Total Aflatoxins",
+            "value": null,
+            "unit": "ug/kg",
+            "limit": 30.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Total Aflatoxins | MISSING ug/kg | Limit: 30.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0624,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | 0.0624 mg/kg | Limit: 0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 1.53,
+            "unit": "mg/kg",
+            "limit": 2.0,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 1.53 mg/kg | Limit: 2.0 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 2,
+      "sample_id": "BENCH-2002",
+      "food_type": "Liquid Milk",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2002\nFood Matrix: Liquid Milk\nReport Date: 2026-12-02\n----------------------------------------\n- Aflatoxin M1: 0.312 ug/kg (Max Limit 0.5 ug/kg)\n- Lead: 0.0162 mg/kg (Max Limit 0.02 mg/kg)\n- Cadmium: 0.0414 mg/kg (Max Limit 0.05 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Aflatoxin M1",
+          "value": 0.312,
+          "unit": "ug/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0162,
+          "unit": "mg/kg",
+          "limit": 0.02
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0414,
+          "unit": "mg/kg",
+          "limit": 0.05
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2002",
+        "food_type": "Liquid Milk",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-02",
+        "records": [
+          {
+            "parameter": "Aflatoxin M1",
+            "value": 0.312,
+            "unit": "ug/kg",
+            "limit": 0.5,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Aflatoxin M1: 0.312 ug/kg (Max Limit 0.5 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0162,
+            "unit": "mg/kg",
+            "limit": 0.02,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.0162 mg/kg (Max Limit 0.02 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0414,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: 0.0414 mg/kg (Max Limit 0.05 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 3,
+      "sample_id": "BENCH-2003",
+      "food_type": "Apple Juice",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2003\nFood Matrix: Apple Juice\nReport Date: 2026-12-03\n----------------------------------------\nPatulin\t39.6 ug/kg\t50.0 ug/kg\nLead\t0.0506 mg/kg\t0.05 mg/kg\nArsenic\t0.0304 mg/kg\t0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Patulin",
+          "value": 39.6,
+          "unit": "ug/kg",
+          "limit": 50.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0506,
+          "unit": "mg/kg",
+          "limit": 0.05
+        },
+        {
+          "parameter": "Arsenic",
+          "value": 0.0304,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2003",
+        "food_type": "Apple Juice",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-03",
+        "records": [
+          {
+            "parameter": "Patulin",
+            "value": 39.6,
+            "unit": "ug/kg",
+            "limit": 50.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Patulin\t39.6 ug/kg\t50.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0506,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t0.0506 mg/kg\t0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Arsenic",
+            "value": 0.0304,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Arsenic\t0.0304 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 4,
+      "sample_id": "BENCH-2004",
+      "food_type": "Wheat",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2004\nFood Matrix: Wheat\nReport Date: 2026-12-04\n----------------------------------------\nOchratoxin A | 21.16 ug/kg | Limit: 20.0 ug/kg\nLead | 0.072 mg/kg | Limit: 0.2 mg/kg\nCadmium | 0.0585 mg/kg | Limit: 0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Ochratoxin A",
+          "value": 21.16,
+          "unit": "ug/kg",
+          "limit": 20.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.072,
+          "unit": "mg/kg",
+          "limit": 0.2
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0585,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2004",
+        "food_type": "Wheat",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-04",
+        "records": [
+          {
+            "parameter": "Ochratoxin A",
+            "value": 21.16,
+            "unit": "ug/kg",
+            "limit": 20.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Ochratoxin A | 21.16 ug/kg | Limit: 20.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.072,
+            "unit": "mg/kg",
+            "limit": 0.2,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.072 mg/kg | Limit: 0.2 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0585,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | 0.0585 mg/kg | Limit: 0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 5,
+      "sample_id": "BENCH-2005",
+      "food_type": "Marine Fish",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2005\nFood Matrix: Marine Fish\nReport Date: 2026-12-05\n----------------------------------------\n- Total Mercury: 0.184 mg/kg (Max Limit 0.5 mg/kg)\n- Cadmium: 0.156 mg/kg (Max Limit 0.3 mg/kg)\n- Lead: 0.234 mg/kg (Max Limit 0.3 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Total Mercury",
+          "value": 0.184,
+          "unit": "mg/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.156,
+          "unit": "mg/kg",
+          "limit": 0.3
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.234,
+          "unit": "mg/kg",
+          "limit": 0.3
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2005",
+        "food_type": "Marine Fish",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-05",
+        "records": [
+          {
+            "parameter": "Total Mercury",
+            "value": 0.184,
+            "unit": "mg/kg",
+            "limit": 0.5,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Total Mercury: 0.184 mg/kg (Max Limit 0.5 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.156,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: 0.156 mg/kg (Max Limit 0.3 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.234,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.234 mg/kg (Max Limit 0.3 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 6,
+      "sample_id": "BENCH-2006",
+      "food_type": "Spices (Chilli/Turmeric)",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2006\nFood Matrix: Spices (Chilli/Turmeric)\nReport Date: 2026-12-06\n----------------------------------------\nTotal Aflatoxins\t18.85 ug/kg\t30.0 ug/kg\nCadmium\t0.0864 mg/kg\t0.1 mg/kg\nLead\t0.28 mg/kg\t2.0 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Aflatoxins",
+          "value": 18.85,
+          "unit": "ug/kg",
+          "limit": 30.0
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0864,
+          "unit": "mg/kg",
+          "limit": 0.1
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.28,
+          "unit": "mg/kg",
+          "limit": 2.0
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2006",
+        "food_type": "Spices (Chilli/Turmeric)",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-06",
+        "records": [
+          {
+            "parameter": "Total Aflatoxins",
+            "value": 18.85,
+            "unit": "ug/kg",
+            "limit": 30.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Total Aflatoxins\t18.85 ug/kg\t30.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0864,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.0864 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.28,
+            "unit": "mg/kg",
+            "limit": 2.0,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t0.28 mg/kg\t2.0 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 7,
+      "sample_id": "BENCH-2007",
+      "food_type": "Liquid Milk",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2007\nFood Matrix: Liquid Milk\nReport Date: 2026-12-07\n----------------------------------------\nAflatoxin M1 | 0.7 mg/kg | Limit: 0.5 ug/kg\nLead | 0.0028 mg/kg | Limit: 0.02 mg/kg\nCadmium | -0.018 mg/kg | Limit: 0.05 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Aflatoxin M1",
+          "value": 0.7,
+          "unit": "mg/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0028,
+          "unit": "mg/kg",
+          "limit": 0.02
+        },
+        {
+          "parameter": "Cadmium",
+          "value": -0.018,
+          "unit": "mg/kg",
+          "limit": 0.05
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2007",
+        "food_type": "Liquid Milk",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-07",
+        "records": [
+          {
+            "parameter": "Aflatoxin M1",
+            "value": 0.7,
+            "unit": "mg/kg",
+            "limit": 0.5,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Aflatoxin M1 | 0.7 mg/kg | Limit: 0.5 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0028,
+            "unit": "mg/kg",
+            "limit": 0.02,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.0028 mg/kg | Limit: 0.02 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": -0.018,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | -0.018 mg/kg | Limit: 0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 8,
+      "sample_id": "BENCH-2008",
+      "food_type": "Apple Juice",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2008\nFood Matrix: Apple Juice\nReport Date: 2026-12-08\n----------------------------------------\n- Patulin: 7.0 ug/kg (Max Limit 50.0 ug/kg)\n- Lead: -0.022 mg/kg (Max Limit 0.05 mg/kg)\n- Arsenic: MISSING mg/kg (Max Limit 0.1 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Patulin",
+          "value": 7.0,
+          "unit": "ug/kg",
+          "limit": 50.0
+        },
+        {
+          "parameter": "Lead",
+          "value": -0.022,
+          "unit": "mg/kg",
+          "limit": 0.05
+        },
+        {
+          "parameter": "Arsenic",
+          "value": null,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2008",
+        "food_type": "Apple Juice",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-08",
+        "records": [
+          {
+            "parameter": "Patulin",
+            "value": 7.0,
+            "unit": "ug/kg",
+            "limit": 50.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Patulin: 7.0 ug/kg (Max Limit 50.0 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": -0.022,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: -0.022 mg/kg (Max Limit 0.05 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Arsenic",
+            "value": null,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Arsenic: MISSING mg/kg (Max Limit 0.1 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 9,
+      "sample_id": "BENCH-2009",
+      "food_type": "Wheat",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2009\nFood Matrix: Wheat\nReport Date: 2026-12-09\n----------------------------------------\nOchratoxin A\t-9.2 ug/kg\t20.0 ug/kg\nLead\tMISSING mg/kg\t0.2 mg/kg\nCadmium\t0.081 mg/kg\t0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Ochratoxin A",
+          "value": -9.2,
+          "unit": "ug/kg",
+          "limit": 20.0
+        },
+        {
+          "parameter": "Lead",
+          "value": null,
+          "unit": "mg/kg",
+          "limit": 0.2
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.081,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2009",
+        "food_type": "Wheat",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-09",
+        "records": [
+          {
+            "parameter": "Ochratoxin A",
+            "value": -9.2,
+            "unit": "ug/kg",
+            "limit": 20.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Ochratoxin A\t-9.2 ug/kg\t20.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": null,
+            "unit": "mg/kg",
+            "limit": 0.2,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\tMISSING mg/kg\t0.2 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.081,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.081 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 10,
+      "sample_id": "BENCH-2010",
+      "food_type": "Marine Fish",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2010\nFood Matrix: Marine Fish\nReport Date: 2026-12-10\n----------------------------------------\nTotal Mercury | MISSING mg/kg | Limit: 0.5 mg/kg\nCadmium | 0.216 mg/kg | Limit: 0.3 mg/kg\nLead | 0.299 mg/kg | Limit: 0.3 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Mercury",
+          "value": null,
+          "unit": "mg/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.216,
+          "unit": "mg/kg",
+          "limit": 0.3
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.299,
+          "unit": "mg/kg",
+          "limit": 0.3
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2010",
+        "food_type": "Marine Fish",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-10",
+        "records": [
+          {
+            "parameter": "Total Mercury",
+            "value": null,
+            "unit": "mg/kg",
+            "limit": 0.5,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Total Mercury | MISSING mg/kg | Limit: 0.5 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.216,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | 0.216 mg/kg | Limit: 0.3 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.299,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.299 mg/kg | Limit: 0.3 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 11,
+      "sample_id": "BENCH-2011",
+      "food_type": "Spices (Chilli/Turmeric)",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2011\nFood Matrix: Spices (Chilli/Turmeric)\nReport Date: 2026-12-11\n----------------------------------------\n- Total Aflatoxins: 26.1 ug/kg (Max Limit 30.0 ug/kg)\n- Cadmium: 0.1104 mg/kg (Max Limit 0.1 mg/kg)\n- Lead: 0.68 mg/kg (Max Limit 2.0 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Total Aflatoxins",
+          "value": 26.1,
+          "unit": "ug/kg",
+          "limit": 30.0
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.1104,
+          "unit": "mg/kg",
+          "limit": 0.1
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.68,
+          "unit": "mg/kg",
+          "limit": 2.0
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2011",
+        "food_type": "Spices (Chilli/Turmeric)",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-11",
+        "records": [
+          {
+            "parameter": "Total Aflatoxins",
+            "value": 26.1,
+            "unit": "ug/kg",
+            "limit": 30.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Total Aflatoxins: 26.1 ug/kg (Max Limit 30.0 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.1104,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: 0.1104 mg/kg (Max Limit 0.1 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.68,
+            "unit": "mg/kg",
+            "limit": 2.0,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.68 mg/kg (Max Limit 2.0 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 12,
+      "sample_id": "BENCH-2012",
+      "food_type": "Liquid Milk",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2012\nFood Matrix: Liquid Milk\nReport Date: 2026-12-12\n----------------------------------------\nAflatoxin M1\t0.552 ug/kg\t0.5 ug/kg\nLead\t0.0072 mg/kg\t0.02 mg/kg\nCadmium\t0.0234 mg/kg\t0.05 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Aflatoxin M1",
+          "value": 0.552,
+          "unit": "ug/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0072,
+          "unit": "mg/kg",
+          "limit": 0.02
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0234,
+          "unit": "mg/kg",
+          "limit": 0.05
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2012",
+        "food_type": "Liquid Milk",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-12",
+        "records": [
+          {
+            "parameter": "Aflatoxin M1",
+            "value": 0.552,
+            "unit": "ug/kg",
+            "limit": 0.5,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Aflatoxin M1\t0.552 ug/kg\t0.5 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0072,
+            "unit": "mg/kg",
+            "limit": 0.02,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t0.0072 mg/kg\t0.02 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0234,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.0234 mg/kg\t0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 13,
+      "sample_id": "BENCH-2013",
+      "food_type": "Apple Juice",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2013\nFood Matrix: Apple Juice\nReport Date: 2026-12-13\n----------------------------------------\nPatulin | 70.0 mg/kg | Limit: 50.0 ug/kg\nLead | 0.0286 mg/kg | Limit: 0.05 mg/kg\nArsenic | 0.014 mg/kg | Limit: 0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Patulin",
+          "value": 70.0,
+          "unit": "mg/kg",
+          "limit": 50.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0286,
+          "unit": "mg/kg",
+          "limit": 0.05
+        },
+        {
+          "parameter": "Arsenic",
+          "value": 0.014,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2013",
+        "food_type": "Apple Juice",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-13",
+        "records": [
+          {
+            "parameter": "Patulin",
+            "value": 70.0,
+            "unit": "mg/kg",
+            "limit": 50.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Patulin | 70.0 mg/kg | Limit: 50.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0286,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.0286 mg/kg | Limit: 0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Arsenic",
+            "value": 0.014,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Arsenic | 0.014 mg/kg | Limit: 0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 14,
+      "sample_id": "BENCH-2014",
+      "food_type": "Wheat",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2014\nFood Matrix: Wheat\nReport Date: 2026-12-14\n----------------------------------------\n- Ochratoxin A: 11.96 ug/kg (Max Limit 20.0 ug/kg)\n- Lead: 0.028 mg/kg (Max Limit 0.2 mg/kg)\n- Cadmium: 0.1035 mg/kg (Max Limit 0.1 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Ochratoxin A",
+          "value": 11.96,
+          "unit": "ug/kg",
+          "limit": 20.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.028,
+          "unit": "mg/kg",
+          "limit": 0.2
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.1035,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2014",
+        "food_type": "Wheat",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-14",
+        "records": [
+          {
+            "parameter": "Ochratoxin A",
+            "value": 11.96,
+            "unit": "ug/kg",
+            "limit": 20.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Ochratoxin A: 11.96 ug/kg (Max Limit 20.0 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.028,
+            "unit": "mg/kg",
+            "limit": 0.2,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.028 mg/kg (Max Limit 0.2 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.1035,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: 0.1035 mg/kg (Max Limit 0.1 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 15,
+      "sample_id": "BENCH-2015",
+      "food_type": "Marine Fish",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2015\nFood Matrix: Marine Fish\nReport Date: 2026-12-15\n----------------------------------------\nTotal Mercury\t0.07 mg/kg\t0.5 mg/kg\nCadmium\t0.276 mg/kg\t0.3 mg/kg\nLead\t-0.13 mg/kg\t0.3 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Mercury",
+          "value": 0.07,
+          "unit": "mg/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.276,
+          "unit": "mg/kg",
+          "limit": 0.3
+        },
+        {
+          "parameter": "Lead",
+          "value": -0.13,
+          "unit": "mg/kg",
+          "limit": 0.3
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2015",
+        "food_type": "Marine Fish",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-15",
+        "records": [
+          {
+            "parameter": "Total Mercury",
+            "value": 0.07,
+            "unit": "mg/kg",
+            "limit": 0.5,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Total Mercury\t0.07 mg/kg\t0.5 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.276,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.276 mg/kg\t0.3 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": -0.13,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t-0.13 mg/kg\t0.3 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 16,
+      "sample_id": "BENCH-2016",
+      "food_type": "Spices (Chilli/Turmeric)",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2016\nFood Matrix: Spices (Chilli/Turmeric)\nReport Date: 2026-12-16\n----------------------------------------\nTotal Aflatoxins | 33.35 ug/kg | Limit: 30.0 ug/kg\nCadmium | -0.048 mg/kg | Limit: 0.1 mg/kg\nLead | 1.105 mg/kg | Limit: 2.0 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Aflatoxins",
+          "value": 33.35,
+          "unit": "ug/kg",
+          "limit": 30.0
+        },
+        {
+          "parameter": "Cadmium",
+          "value": -0.048,
+          "unit": "mg/kg",
+          "limit": 0.1
+        },
+        {
+          "parameter": "Lead",
+          "value": 1.105,
+          "unit": "mg/kg",
+          "limit": 2.0
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2016",
+        "food_type": "Spices (Chilli/Turmeric)",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-16",
+        "records": [
+          {
+            "parameter": "Total Aflatoxins",
+            "value": 33.35,
+            "unit": "ug/kg",
+            "limit": 30.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Total Aflatoxins | 33.35 ug/kg | Limit: 30.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": -0.048,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | -0.048 mg/kg | Limit: 0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 1.105,
+            "unit": "mg/kg",
+            "limit": 2.0,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 1.105 mg/kg | Limit: 2.0 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 17,
+      "sample_id": "BENCH-2017",
+      "food_type": "Liquid Milk",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2017\nFood Matrix: Liquid Milk\nReport Date: 2026-12-17\n----------------------------------------\n- Aflatoxin M1: -0.24 ug/kg (Max Limit 0.5 ug/kg)\n- Lead: 0.0117 mg/kg (Max Limit 0.02 mg/kg)\n- Cadmium: MISSING mg/kg (Max Limit 0.05 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Aflatoxin M1",
+          "value": -0.24,
+          "unit": "ug/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0117,
+          "unit": "mg/kg",
+          "limit": 0.02
+        },
+        {
+          "parameter": "Cadmium",
+          "value": null,
+          "unit": "mg/kg",
+          "limit": 0.05
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2017",
+        "food_type": "Liquid Milk",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-17",
+        "records": [
+          {
+            "parameter": "Aflatoxin M1",
+            "value": -0.24,
+            "unit": "ug/kg",
+            "limit": 0.5,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Aflatoxin M1: -0.24 ug/kg (Max Limit 0.5 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0117,
+            "unit": "mg/kg",
+            "limit": 0.02,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.0117 mg/kg (Max Limit 0.02 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": null,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: MISSING mg/kg (Max Limit 0.05 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 18,
+      "sample_id": "BENCH-2018",
+      "food_type": "Apple Juice",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2018\nFood Matrix: Apple Juice\nReport Date: 2026-12-18\n----------------------------------------\nPatulin\t28.6 ug/kg\t50.0 ug/kg\nLead\tMISSING mg/kg\t0.05 mg/kg\nArsenic\t0.0874 mg/kg\t0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Patulin",
+          "value": 28.6,
+          "unit": "ug/kg",
+          "limit": 50.0
+        },
+        {
+          "parameter": "Lead",
+          "value": null,
+          "unit": "mg/kg",
+          "limit": 0.05
+        },
+        {
+          "parameter": "Arsenic",
+          "value": 0.0874,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2018",
+        "food_type": "Apple Juice",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-18",
+        "records": [
+          {
+            "parameter": "Patulin",
+            "value": 28.6,
+            "unit": "ug/kg",
+            "limit": 50.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Patulin\t28.6 ug/kg\t50.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": null,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\tMISSING mg/kg\t0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Arsenic",
+            "value": 0.0874,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Arsenic\t0.0874 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 19,
+      "sample_id": "BENCH-2019",
+      "food_type": "Wheat",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2019\nFood Matrix: Wheat\nReport Date: 2026-12-19\n----------------------------------------\nOchratoxin A | MISSING ug/kg | Limit: 20.0 ug/kg\nLead | 0.207 mg/kg | Limit: 0.2 mg/kg\nCadmium | 0.036 mg/kg | Limit: 0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Ochratoxin A",
+          "value": null,
+          "unit": "ug/kg",
+          "limit": 20.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.207,
+          "unit": "mg/kg",
+          "limit": 0.2
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.036,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2019",
+        "food_type": "Wheat",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-19",
+        "records": [
+          {
+            "parameter": "Ochratoxin A",
+            "value": null,
+            "unit": "ug/kg",
+            "limit": 20.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Ochratoxin A | MISSING ug/kg | Limit: 20.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.207,
+            "unit": "mg/kg",
+            "limit": 0.2,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.207 mg/kg | Limit: 0.2 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.036,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | 0.036 mg/kg | Limit: 0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 20,
+      "sample_id": "BENCH-2020",
+      "food_type": "Marine Fish",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2020\nFood Matrix: Marine Fish\nReport Date: 2026-12-20\n----------------------------------------\n- Total Mercury: 0.529 mg/kg (Max Limit 0.5 mg/kg)\n- Cadmium: 0.096 mg/kg (Max Limit 0.3 mg/kg)\n- Lead: 0.042 mg/kg (Max Limit 0.3 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Total Mercury",
+          "value": 0.529,
+          "unit": "mg/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.096,
+          "unit": "mg/kg",
+          "limit": 0.3
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.042,
+          "unit": "mg/kg",
+          "limit": 0.3
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2020",
+        "food_type": "Marine Fish",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-20",
+        "records": [
+          {
+            "parameter": "Total Mercury",
+            "value": 0.529,
+            "unit": "mg/kg",
+            "limit": 0.5,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Total Mercury: 0.529 mg/kg (Max Limit 0.5 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.096,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Cadmium: 0.096 mg/kg (Max Limit 0.3 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.042,
+            "unit": "mg/kg",
+            "limit": 0.3,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.042 mg/kg (Max Limit 0.3 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 21,
+      "sample_id": "BENCH-2021",
+      "food_type": "Spices (Chilli/Turmeric)",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #1\nSample ID: BENCH-2021\nFood Matrix: Spices (Chilli/Turmeric)\nReport Date: 2026-12-21\n----------------------------------------\nTotal Aflatoxins\t11.6 ug/kg\t30.0 ug/kg\nCadmium\t0.014 mg/kg\t0.1 mg/kg\nLead\t1.53 mg/kg\t2.0 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Total Aflatoxins",
+          "value": 11.6,
+          "unit": "ug/kg",
+          "limit": 30.0
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.014,
+          "unit": "mg/kg",
+          "limit": 0.1
+        },
+        {
+          "parameter": "Lead",
+          "value": 1.53,
+          "unit": "mg/kg",
+          "limit": 2.0
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2021",
+        "food_type": "Spices (Chilli/Turmeric)",
+        "lab_name": "Regional Synthetic Food Lab #1",
+        "report_date": "2026-12-21",
+        "records": [
+          {
+            "parameter": "Total Aflatoxins",
+            "value": 11.6,
+            "unit": "ug/kg",
+            "limit": 30.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Total Aflatoxins\t11.6 ug/kg\t30.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.014,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.014 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 1.53,
+            "unit": "mg/kg",
+            "limit": 2.0,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t1.53 mg/kg\t2.0 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 22,
+      "sample_id": "BENCH-2022",
+      "food_type": "Liquid Milk",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #2\nSample ID: BENCH-2022\nFood Matrix: Liquid Milk\nReport Date: 2026-12-22\n----------------------------------------\nAflatoxin M1 | 0.07 ug/kg | Limit: 0.5 ug/kg\nLead | 0.0162 mg/kg | Limit: 0.02 mg/kg\nCadmium | 0.0414 mg/kg | Limit: 0.05 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Aflatoxin M1",
+          "value": 0.07,
+          "unit": "ug/kg",
+          "limit": 0.5
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0162,
+          "unit": "mg/kg",
+          "limit": 0.02
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0414,
+          "unit": "mg/kg",
+          "limit": 0.05
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2022",
+        "food_type": "Liquid Milk",
+        "lab_name": "Regional Synthetic Food Lab #2",
+        "report_date": "2026-12-22",
+        "records": [
+          {
+            "parameter": "Aflatoxin M1",
+            "value": 0.07,
+            "unit": "ug/kg",
+            "limit": 0.5,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Aflatoxin M1 | 0.07 ug/kg | Limit: 0.5 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0162,
+            "unit": "mg/kg",
+            "limit": 0.02,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead | 0.0162 mg/kg | Limit: 0.02 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0414,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium | 0.0414 mg/kg | Limit: 0.05 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 23,
+      "sample_id": "BENCH-2023",
+      "food_type": "Apple Juice",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #3\nSample ID: BENCH-2023\nFood Matrix: Apple Juice\nReport Date: 2026-12-23\n----------------------------------------\n- Patulin: 39.6 ug/kg (Max Limit 50.0 ug/kg)\n- Lead: 0.0506 mg/kg (Max Limit 0.05 mg/kg)\n- Arsenic: -0.038 mg/kg (Max Limit 0.1 mg/kg)",
+      "ground_truth": [
+        {
+          "parameter": "Patulin",
+          "value": 39.6,
+          "unit": "ug/kg",
+          "limit": 50.0
+        },
+        {
+          "parameter": "Lead",
+          "value": 0.0506,
+          "unit": "mg/kg",
+          "limit": 0.05
+        },
+        {
+          "parameter": "Arsenic",
+          "value": -0.038,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2023",
+        "food_type": "Apple Juice",
+        "lab_name": "Regional Synthetic Food Lab #3",
+        "report_date": "2026-12-23",
+        "records": [
+          {
+            "parameter": "Patulin",
+            "value": 39.6,
+            "unit": "ug/kg",
+            "limit": 50.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "- Patulin: 39.6 ug/kg (Max Limit 50.0 ug/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": 0.0506,
+            "unit": "mg/kg",
+            "limit": 0.05,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Lead: 0.0506 mg/kg (Max Limit 0.05 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Arsenic",
+            "value": -0.038,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "- Arsenic: -0.038 mg/kg (Max Limit 0.1 mg/kg)",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    },
+    {
+      "report_index": 24,
+      "sample_id": "BENCH-2024",
+      "food_type": "Wheat",
+      "raw_text": "SYNTHETIC FOOD TESTING CERTIFICATE (BENCHMARK)\nLab Name: Regional Synthetic Food Lab #4\nSample ID: BENCH-2024\nFood Matrix: Wheat\nReport Date: 2026-12-24\n----------------------------------------\nOchratoxin A\t21.16 ug/kg\t20.0 ug/kg\nLead\t-0.09 mg/kg\t0.2 mg/kg\nCadmium\t0.0585 mg/kg\t0.1 mg/kg",
+      "ground_truth": [
+        {
+          "parameter": "Ochratoxin A",
+          "value": 21.16,
+          "unit": "ug/kg",
+          "limit": 20.0
+        },
+        {
+          "parameter": "Lead",
+          "value": -0.09,
+          "unit": "mg/kg",
+          "limit": 0.2
+        },
+        {
+          "parameter": "Cadmium",
+          "value": 0.0585,
+          "unit": "mg/kg",
+          "limit": 0.1
+        }
+      ],
+      "extracted": {
+        "sample_id": "BENCH-2024",
+        "food_type": "Wheat",
+        "lab_name": "Regional Synthetic Food Lab #4",
+        "report_date": "2026-12-24",
+        "records": [
+          {
+            "parameter": "Ochratoxin A",
+            "value": 21.16,
+            "unit": "ug/kg",
+            "limit": 20.0,
+            "limit_unit": "ug/kg",
+            "raw_text_snippet": "Ochratoxin A\t21.16 ug/kg\t20.0 ug/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Lead",
+            "value": -0.09,
+            "unit": "mg/kg",
+            "limit": 0.2,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Lead\t-0.09 mg/kg\t0.2 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          },
+          {
+            "parameter": "Cadmium",
+            "value": 0.0585,
+            "unit": "mg/kg",
+            "limit": 0.1,
+            "limit_unit": "mg/kg",
+            "raw_text_snippet": "Cadmium\t0.0585 mg/kg\t0.1 mg/kg",
+            "confidence": 0.94,
+            "bbox": null
+          }
+        ]
+      }
+    }
+  ]
+}

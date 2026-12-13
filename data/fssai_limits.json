@@ -1,0 +1,205 @@
+{
+  "dataset_notice": "Synthetic laboratory dataset parameters. Official limits cite Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011 where verified; all other thresholds are explicitly marked 'illustrative'. Never interpret synthetic data as real FSSAI surveillance findings.",
+  "limits": [
+    {
+      "food_type": "Spices (Chilli/Turmeric)",
+      "parameter": "Total Aflatoxins",
+      "limit": 30.0,
+      "unit": "ug/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Spices)",
+      "is_official_fssai": true,
+      "baseline_mean": 14.5,
+      "baseline_log_sigma": 0.65
+    },
+    {
+      "food_type": "Spices (Chilli/Turmeric)",
+      "parameter": "Cadmium",
+      "limit": 0.1,
+      "unit": "mg/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Turmeric whole and powder)",
+      "is_official_fssai": true,
+      "baseline_mean": 0.048,
+      "baseline_log_sigma": 0.60
+    },
+    {
+      "food_type": "Spices (Chilli/Turmeric)",
+      "parameter": "Lead",
+      "limit": 2.0,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.85,
+      "baseline_log_sigma": 0.65
+    },
+    {
+      "food_type": "Spices (Chilli/Turmeric)",
+      "parameter": "Arsenic",
+      "limit": 1.0,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.35,
+      "baseline_log_sigma": 0.60
+    },
+    {
+      "food_type": "Liquid Milk",
+      "parameter": "Aflatoxin M1",
+      "limit": 0.5,
+      "unit": "ug/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Milk)",
+      "is_official_fssai": true,
+      "baseline_mean": 0.24,
+      "baseline_log_sigma": 0.62
+    },
+    {
+      "food_type": "Liquid Milk",
+      "parameter": "Lead",
+      "limit": 0.02,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.009,
+      "baseline_log_sigma": 0.58
+    },
+    {
+      "food_type": "Liquid Milk",
+      "parameter": "Cadmium",
+      "limit": 0.05,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.018,
+      "baseline_log_sigma": 0.55
+    },
+    {
+      "food_type": "Liquid Milk",
+      "parameter": "Arsenic",
+      "limit": 0.1,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.040,
+      "baseline_log_sigma": 0.55
+    },
+    {
+      "food_type": "Apple Juice",
+      "parameter": "Patulin",
+      "limit": 50.0,
+      "unit": "ug/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Apple juice)",
+      "is_official_fssai": true,
+      "baseline_mean": 22.0,
+      "baseline_log_sigma": 0.64
+    },
+    {
+      "food_type": "Apple Juice",
+      "parameter": "Lead",
+      "limit": 0.05,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.022,
+      "baseline_log_sigma": 0.58
+    },
+    {
+      "food_type": "Apple Juice",
+      "parameter": "Arsenic",
+      "limit": 0.1,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.038,
+      "baseline_log_sigma": 0.55
+    },
+    {
+      "food_type": "Apple Juice",
+      "parameter": "Cadmium",
+      "limit": 0.05,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.019,
+      "baseline_log_sigma": 0.52
+    },
+    {
+      "food_type": "Wheat",
+      "parameter": "Ochratoxin A",
+      "limit": 20.0,
+      "unit": "ug/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Wheat, barley and rye)",
+      "is_official_fssai": true,
+      "baseline_mean": 9.2,
+      "baseline_log_sigma": 0.62
+    },
+    {
+      "food_type": "Wheat",
+      "parameter": "Lead",
+      "limit": 0.2,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.09,
+      "baseline_log_sigma": 0.60
+    },
+    {
+      "food_type": "Wheat",
+      "parameter": "Cadmium",
+      "limit": 0.1,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.045,
+      "baseline_log_sigma": 0.58
+    },
+    {
+      "food_type": "Wheat",
+      "parameter": "Arsenic",
+      "limit": 0.5,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.20,
+      "baseline_log_sigma": 0.55
+    },
+    {
+      "food_type": "Marine Fish",
+      "parameter": "Total Mercury",
+      "limit": 0.5,
+      "unit": "mg/kg",
+      "citation": "FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Fish)",
+      "is_official_fssai": true,
+      "baseline_mean": 0.23,
+      "baseline_log_sigma": 0.64
+    },
+    {
+      "food_type": "Marine Fish",
+      "parameter": "Cadmium",
+      "limit": 0.3,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.12,
+      "baseline_log_sigma": 0.60
+    },
+    {
+      "food_type": "Marine Fish",
+      "parameter": "Lead",
+      "limit": 0.3,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.13,
+      "baseline_log_sigma": 0.58
+    },
+    {
+      "food_type": "Marine Fish",
+      "parameter": "Arsenic",
+      "limit": 1.0,
+      "unit": "mg/kg",
+      "citation": "illustrative",
+      "is_official_fssai": false,
+      "baseline_mean": 0.42,
+      "baseline_log_sigma": 0.60
+    }
+  ]
+}

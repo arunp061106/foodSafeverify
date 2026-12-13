@@ -1,0 +1,41 @@
+sample_id,food_type,parameter,value,unit,limit,limit_unit,citation
+FS-1042,Spices (Chilli/Turmeric),Total Aflatoxins,4.2,ug/kg,30.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Spices)"
+FS-1042,Spices (Chilli/Turmeric),Cadmium,0.1346,mg/kg,0.1,mg/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Turmeric whole and powder)"
+FS-1042,Spices (Chilli/Turmeric),Lead,1.701,mg/kg,2.0,mg/kg,illustrative
+FS-1042,Spices (Chilli/Turmeric),Arsenic,0.6218,mg/kg,1.0,mg/kg,illustrative
+FS-1001,Spices (Chilli/Turmeric),Total Aflatoxins,11.05,ug/kg,30.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Spices)"
+FS-1001,Spices (Chilli/Turmeric),Cadmium,0.0761,mg/kg,0.1,mg/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Turmeric whole and powder)"
+FS-1001,Spices (Chilli/Turmeric),Lead,1.496,mg/kg,2.0,mg/kg,illustrative
+FS-1001,Spices (Chilli/Turmeric),Arsenic,0.1934,mg/kg,1.0,mg/kg,illustrative
+FS-1002,Liquid Milk,Aflatoxin M1,0.1235,ug/kg,0.5,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Milk)"
+FS-1002,Liquid Milk,Lead,0.0039,mg/kg,0.02,mg/kg,illustrative
+FS-1002,Liquid Milk,Cadmium,0.0087,g/kg,0.05,mg/kg,illustrative
+FS-1002,Liquid Milk,Arsenic,0.0144,mg/kg,0.1,mg/kg,illustrative
+FS-1003,Apple Juice,Patulin,49.32,ug/kg,50.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Apple juice)"
+FS-1003,Apple Juice,Lead,0.0366,mg/kg,0.05,mg/kg,illustrative
+FS-1003,Apple Juice,Arsenic,0.0922,ug/kg,0.1,mg/kg,illustrative
+FS-1003,Apple Juice,Cadmium,0.0361,mg/kg,0.05,mg/kg,illustrative
+FS-1004,Wheat,Ochratoxin A,6.654,ug/kg,20.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Wheat, barley and rye)"
+FS-1004,Wheat,Lead,0.0386,mg/kg,0.2,mg/kg,illustrative
+FS-1004,Wheat,Cadmium,0.0391,mg/kg,0.1,mg/kg,illustrative
+FS-1004,Wheat,Arsenic,0.1225,mg/kg,0.5,mg/kg,illustrative
+FS-1005,Marine Fish,Total Mercury,0.1565,mg/kg,0.5,mg/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Fish)"
+FS-1005,Marine Fish,Cadmium,1.746,mg/kg,0.3,mg/kg,illustrative
+FS-1005,Marine Fish,Lead,0.01108,mg/kg,0.3,mg/kg,illustrative
+FS-1005,Marine Fish,Arsenic,0.321,mg/kg,1.0,mg/kg,illustrative
+FS-1006,Spices (Chilli/Turmeric),Total Aflatoxins,14.96,ug/kg,30.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Spices)"
+FS-1006,Spices (Chilli/Turmeric),Cadmium,0.0456,mg/kg,0.1,mg/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.1.1 (Turmeric whole and powder)"
+FS-1006,Spices (Chilli/Turmeric),Lead,0.8338,mg/kg,2.0,mg/kg,illustrative
+FS-1006,Spices (Chilli/Turmeric),Arsenic,0.3411,mg/kg,1.0,mg/kg,illustrative
+FS-1007,Liquid Milk,Aflatoxin M1,0.6617,g/kg,0.5,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Milk)"
+FS-1007,Liquid Milk,Lead,0.0241,mg/kg,0.02,mg/kg,illustrative
+FS-1007,Liquid Milk,Cadmium,0.0437,mg/kg,0.05,mg/kg,illustrative
+FS-1007,Liquid Milk,Arsenic,0.1619,mg/kg,0.1,mg/kg,illustrative
+FS-1008,Apple Juice,Patulin,39.04,ug/kg,50.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Apple juice)"
+FS-1008,Apple Juice,Lead,0.00298,mg/100g,0.05,mg/kg,illustrative
+FS-1008,Apple Juice,Arsenic,0.0527,mg/kg,0.1,mg/kg,illustrative
+FS-1008,Apple Juice,Cadmium,0.044,mg/kg,0.05,mg/kg,illustrative
+FS-1009,Wheat,Ochratoxin A,17.23,ug/kg,20.0,ug/kg,"FSSAI Contaminants, Toxins and Residues Regulations, 2011, Reg. 2.2.1 (Wheat, barley and rye)"
+FS-1009,Wheat,Lead,0.1045,mg/kg,0.2,mg/kg,illustrative
+FS-1009,Wheat,Cadmium,0.0739,mg/kg,0.1,mg/kg,illustrative
+FS-1009,Wheat,Arsenic,0.3138,mg/kg,0.5,mg/kg,illustrative

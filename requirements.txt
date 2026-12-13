@@ -1,0 +1,16 @@
+fastapi==0.162.2
+uvicorn==0.54.0
+pydantic==2.14.3
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.10.0
+shap==0.54.1
+joblib==1.6.0
+sqlalchemy==2.1.8
+psycopg2-binary==2.9.13
+httpx==0.28.1
+python-multipart==0.0.32
+pypdf==6.20.1
+pillow==12.3.0
+reportlab==5.1.0
+pytest==9.1.1
