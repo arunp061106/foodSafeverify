@@ -29,4 +29,4 @@ COPY --from=frontend-builder /app/frontend/dist ./frontend/dist
 RUN python -c "from src.data_gen import load_synthetic_dataset; from src.model import load_model_artifact; from src.extractor import build_and_evaluate_extraction_benchmark; load_synthetic_dataset(); load_model_artifact(); build_and_evaluate_extraction_benchmark()"
 
 EXPOSE 8000
-CMD ["uvicorn", "src.api:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn src.api:app --host 0.0.0.0 --port ${PORT:-8000}"]
