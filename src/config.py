@@ -15,6 +15,8 @@ FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
 _raw_db = os.getenv("DATABASE_URL", f"sqlite:///{(BASE_DIR / 'foodsafe_verify.db').as_posix()}")
 if _raw_db.startswith("postgres://"):
     _raw_db = _raw_db.replace("postgres://", "postgresql+psycopg2://", 1)
+elif _raw_db.startswith("postgresql://"):
+    _raw_db = _raw_db.replace("postgresql://", "postgresql+psycopg2://", 1)
 DATABASE_URL = _raw_db
 MAX_UPLOAD_BYTES = int(os.getenv("MAX_UPLOAD_MB", "5")) * 1024 * 1024
 ALLOWED_REPORT_EXTENSIONS = {".csv", ".png", ".jpg", ".jpeg", ".webp", ".pdf", ".txt", ".json"}
